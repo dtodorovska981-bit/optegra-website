@@ -473,9 +473,10 @@ section {
 }
 
 .brands__row {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  display: flex;
+  justify-content: center;
   align-items: center;
+  gap: 0 112px;
   padding-top: 32px;
   padding-bottom: 28px;
 }
@@ -495,7 +496,6 @@ section {
 .brands__logo--haraz { width: 221px; }
 .brands__logo--samis { width: 113px; }
 .brands__logo--levelzero { width: 257px; }
-.brands__logo--spot { width: 131px; }
 
 /* ---------- De-risk ---------- */
 
@@ -1893,7 +1893,7 @@ legend.q { margin-bottom: 14px; }
   .split-head { flex-direction: column; align-items: flex-start; gap: 20px; }
   .lead--400, .lead--380, .lead--360 { width: auto; max-width: 520px; }
 
-  .brands__row { grid-template-columns: repeat(2, 1fr); gap: 8px 24px; }
+  .brands__row { gap: 0 64px; }
 
   .stages { grid-template-columns: repeat(2, 1fr); margin-top: 48px; }
 
@@ -1976,11 +1976,12 @@ legend.q { margin-bottom: 14px; }
   .sides { padding: 72px 0 80px; }
   .mapform { padding: 80px 0; }
 
+  .brands__row { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px 24px; }
   .brands__row li { height: 110px; }
+  .brands__row li:last-child { grid-column: 1 / -1; }
   .brands__logo--haraz { width: 150px; }
   .brands__logo--samis { width: 88px; }
   .brands__logo--levelzero { width: 170px; }
-  .brands__logo--spot { width: 100px; }
 
   .stages { grid-template-columns: 1fr; gap: 16px; }
   .stage-card { min-height: 0; }
