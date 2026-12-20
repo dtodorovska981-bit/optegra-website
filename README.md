@@ -40,12 +40,7 @@ must be set to **GitHub Actions** (one-time step).
 
 ## Contact form
 
-The "Map your expansion" form works without a backend: it opens the visitor's email app with their answers.
-To change that, add repository variables under **Settings → Secrets and variables → Actions → Variables**:
-
-| Variable        | Effect                                                                  |
-| --------------- | ----------------------------------------------------------------------- |
-| `CONTACT_EMAIL` | Address the email is sent to (for example `hello@optegra-advisors.info`) |
-| `FORM_ENDPOINT` | A form service URL (Formspree, Basin, …); answers are POSTed as JSON     |
-
-Re-run the deploy workflow after changing them.
+The "Map your expansion" section embeds the Pipefy form
+[ePAOcQsS](https://app.pipefy.com/public/form/ePAOcQsS) in an iframe (`partials/contact-form.html`), so
+submissions land in Pipefy. Its fields, colours and confirmation message are edited in Pipefy, not here.
+If the form gets much longer or shorter, adjust the iframe height in `.mapform__frame iframe` in `src/style.css`.
