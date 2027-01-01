@@ -1290,15 +1290,7 @@ section {
   box-shadow: 0 10px 20px -8px rgba(74, 144, 194, 0.6);
 }
 
-.person__num {
-  font-size: 10.5px;
-  font-weight: 600;
-  letter-spacing: 1px;
-  color: var(--blue);
-}
-
 .person h3 {
-  margin-top: 5px;
   font-family: var(--font-display);
   font-weight: 500;
   font-size: 19px;
