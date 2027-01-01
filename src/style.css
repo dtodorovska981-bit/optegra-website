@@ -1838,6 +1838,16 @@ legend.q { margin-bottom: 14px; }
 
 .footer__bottom a:hover { color: var(--white); }
 
+/* D&B Small Business Badge: shown at its supplied size, with clear space around it. */
+.footer__badge {
+  display: flex;
+  justify-content: flex-start;
+  padding: 26px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+}
+/* Undo the footer logo's fixed 174px width so the badge keeps its own proportions. */
+.footer__badge img { width: auto; height: auto; }
+
 /* ---------- Responsive ---------- */
 
 @media (max-width: 1360px) {
